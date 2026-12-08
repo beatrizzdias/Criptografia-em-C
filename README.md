@@ -6,13 +6,13 @@ Programa em C que criptografa e descriptografa uma palavra combinando a **Cifra 
 
 | Nome | RA |
 |------|----|
-| [NOME DO INTEGRANTE 1] | [RA] |
-| [NOME DO INTEGRANTE 2] | [RA] |
-| [NOME DO INTEGRANTE 3] | [RA] |
+| Beatriz Fonseca Dias | 47272139 |
+| Letícia Santos da Silva | 47551976 |
+| Vitoria Aparecida de Assis Silva | 46625909 |
 
 **Repositório GitHub:** [COLE AQUI O LINK DO REPOSITÓRIO]
 
-**Disciplina / Professor:** [DISCIPLINA] / [PROFESSOR]
+**Disciplina / Professor:** Algoritmos e Pensamento Computacional / Rafael Cotrin
 
 ---
 
