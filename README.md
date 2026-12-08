@@ -10,7 +10,7 @@ Programa em C que criptografa e descriptografa uma palavra combinando a **Cifra 
 | Letícia Santos da Silva | 47551976 |
 | Vitoria Aparecida de Assis Silva | 46625909 |
 
-**Repositório GitHub:** [COLE AQUI O LINK DO REPOSITÓRIO]
+**Repositório GitHub:** https://github.com/beatrizzdias/Criptografia-em-C
 
 **Disciplina / Professor:** Algoritmos e Pensamento Computacional / Rafael Cotrin
 
